@@ -1,6 +1,9 @@
 {
   "name": "ratewise",
   "private": true,
+  "overrides": {
+    "iconv-lite": "0.7.0"
+  },
   "workspaces": [
     "client",
     "server"

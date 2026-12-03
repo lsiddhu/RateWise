@@ -1,5 +1,4 @@
-﻿import "dotenv/config";
-import express from "express";
+﻿import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import bcrypt from "bcryptjs";
@@ -443,6 +442,5 @@ app.use((err, _req, res, _next) => {
   if (err.code === "P2025") return res.status(404).json({ error: "Record not found." });
   res.status(500).json({ error: "Something went wrong. Please try again." });
 });
-app.listen(process.env.PORT || 4000, () =>
-  console.log(`RateWise API listening on ${process.env.PORT || 4000}`),
-);
+
+export default app;
